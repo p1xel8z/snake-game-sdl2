@@ -2,7 +2,7 @@
 
 A simple Snake game built in C using the SDL2 library while learning the fundamentals of game programming.
 
-![Gameplay](screenshot.png)
+![Gameplay](gameplay.png)
 
 ---
 
